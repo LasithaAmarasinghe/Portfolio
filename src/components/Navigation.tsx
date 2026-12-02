@@ -17,7 +17,7 @@ import {
   Wrench,
   X,
 } from "lucide-react";
-import { SiMedium } from "react-icons/si";
+import { SiGooglescholar, SiMedium } from "react-icons/si";
 import ThemeToggle from "@/components/ThemeToggle";
 import profilePic from "@/assets/about/lasitha1.jpg";
 
@@ -25,6 +25,7 @@ const navItems = [
   { label: "About", href: "#about", icon: User },
   { label: "Experience", href: "#experience", icon: Briefcase },
   { label: "Education", href: "#education", icon: GraduationCap },
+  { label: "Publications", href: "#publications", icon: BookOpen },
   { label: "Projects", href: "#projects", icon: FolderGit2 },
   { label: "Skills", href: "#skills", icon: Wrench },
   { label: "Achievements", href: "#achievements", icon: Award },
@@ -37,7 +38,8 @@ const socialLinks = [
   { label: "GitHub", href: "https://github.com/LasithaAmarasinghe", icon: Github },
   { label: "LinkedIn", href: "https://linkedin.com/in/lasithaamarasinghe", icon: Linkedin },
   { label: "Medium", href: "https://medium.com/@amarasinghelra", icon: SiMedium },
-  { label: "CV", href: "/Lasitha Amarasinghe CV.pdf", icon: FileText },
+  { label: "Google Scholar", href: "https://scholar.google.com/citations?user=yg74WT4AAAAJ&hl=en", icon: SiGooglescholar },
+  { label: "CV", href: "/CV_Lasitha_Amarasinghe.pdf", icon: FileText },
 ];
 
 const Navigation = () => {

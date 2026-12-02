@@ -149,7 +149,7 @@ const Leadership = () => {
 	// global list of leadership images (used as fallback when item-level galleries aren't provided)
 	const leadershipGallery = leadership.filter((i) => i.image).map((i) => i.image);
 	return (
-		<section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-background" id="leadership">
+		<section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-muted/30" id="leadership">
 			<div className="container mx-auto max-w-7xl">
 				<SectionHeading title="Leadership & Volunteering" />
 

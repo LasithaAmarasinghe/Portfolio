@@ -4,14 +4,8 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { ChevronDown, ChevronUp, ExternalLink, Github, Image as ImageIcon, Video } from "lucide-react";
+import { ChevronDown, ChevronUp, ExternalLink, FileText, Github, Image as ImageIcon, Video } from "lucide-react";
 
-import neocare from "@/assets/projects/neocare.png";
-import neocare1 from "@/assets/projects/neocare1.png";
-import neocare2 from "@/assets/projects/neocare2.png";
-import neocare3 from "@/assets/projects/neocare3.jpg";
-import neocare4 from "@/assets/projects/neocare4.jpg";
-import neocare5 from "@/assets/projects/neocare5.jpg";  
 import transform from "@/assets/projects/transform.png";
 import transformer1 from "@/assets/projects/transformer1.png";
 import transformer2 from "@/assets/projects/transformer2.png";
@@ -25,9 +19,6 @@ import uav1Mp4 from "@/assets/projects/uav1.mp4";
 import actura from "@/assets/projects/actura.png";
 import actura1 from "@/assets/projects/actura1.webm";
 import actura1Mp4 from "@/assets/projects/actura1.mp4";
-import youtube from "@/assets/projects/youtube.png";
-import youtube1 from "@/assets/projects/youtube1.png";
-import youtube2 from "@/assets/projects/youtube2.png";
 import flower from "@/assets/projects/flower.png";
 import flower1 from "@/assets/projects/flower1.png";
 import flower2 from "@/assets/projects/flower2.jpg";
@@ -68,13 +59,10 @@ import smartPlug2 from "/src/assets/projects/smart-plug2.png";
 import smartPlug3 from "/src/assets/projects/smart-plug3.jpg";
 import smartPlug4 from "/src/assets/projects/smart-plug4.jpg";
 import smartPlug5 from "/src/assets/projects/smart-plug5.jpg";
-import studymate from "/src/assets/projects/studymate.png";
-import studymate1 from "/src/assets/projects/studymate1.png";
-import studymate2 from "/src/assets/projects/studymate2.png";
-import studymate3 from "/src/assets/projects/studymate3.png";
-import studymate4 from "/src/assets/projects/studymate4.png";
-import studymate5 from "/src/assets/projects/studymate5.png";
-import studymate6 from "/src/assets/projects/studymate6.png";
+import tealeafThumb from "@/assets/projects/tealeaf-thumb.jpg";
+import tealeaf from "@/assets/projects/tealeaf.jpg";
+import tealeaf1 from "@/assets/projects/tealeaf1.jpg";
+import tealeaf2 from "@/assets/projects/tealeaf2.png";
 import convnext from "/src/assets/projects/convnext.png";
 import convnext1 from "/src/assets/projects/convnext1.png";
 import convnext2 from "/src/assets/projects/convnext2.png";
@@ -94,23 +82,6 @@ import ragAssistant1Mp4 from "/src/assets/projects/rag-assistant.mp4";
 
 
 const projects = [
-  {
-    title: "NeoCare",
-    description: "Non-invasive neonatal monitoring system using rPPG and facial video to estimate HR, SpO2, and jaundice, quantizing models for mobile inference.",
-    tags: ["Python", "PyTorch", "OpenCV", "TFLite"],
-    image: neocare,
-    gallery: [neocare1, neocare2, neocare3, neocare4, neocare5], 
-    github: "https://github.com/NeoCare-ENTC",
-  },
-  {
-    title: "Transformer Management System",
-    description: "Scalable inspection platform utilizing a Java-Python microservice architecture to automate thermal anomaly detection via Computer Vision.",
-    tags: ["React.js", "Java Spring", "PostgreSQL"],
-    image: transform,
-    gallery: [transformer1, transformer2, transformer3, transformer4, transformer5, transformer6], 
-    github: "https://github.com/Web-Wizards-ENTC/Transformer",
-  },
-  
    {
     title: "CSE Smart Scout",
     description: "A hierarchical multi-agent system that orchestrates specialized AI workers to perform real-time analysis & market research for Colombo Stock Exchange.",
@@ -128,6 +99,7 @@ const projects = [
     previewMp4: uav1Mp4,
     gallery: [uav], 
     github: "https://github.com/LasithaAmarasinghe/IEEE-VIP-Cup-2025-Multimodal-UAV-Detection-Tracking-and-Payload-Identification",
+    paper: "/papers/See_the_Unseen_UAV_RGB_IR_Fusion.pdf",
   },
   {
     title: "Enhanced ConvNeXt",
@@ -136,6 +108,7 @@ const projects = [
     image: convnext,
     gallery: [convnext1, convnext2, convnext3, convnext4], 
     github: "https://github.com/LasithaAmarasinghe/ConvNeXt-Improved",
+    paper: "/papers/ConvNeXt_MSTB_Multi_Scale.pdf",
   },
   {
     title: "Hybrid Agentic RAG Assistant",
@@ -146,6 +119,22 @@ const projects = [
     previewMp4: ragAssistant1Mp4,
     gallery: [ragAssistant],
     github: "https://github.com/LasithaAmarasinghe/Verifiable-RAG-Assistant",
+  },
+  {
+    title: "TeaLeaf Lens",
+    description: "Edge–cloud tea leaf disease detection across 8 classes using an INT8-quantized MobileNetV3 (9× smaller) with Grad-CAM explainability.",
+    tags: ["TensorFlow Lite", "Explainable AI", "AWS"],
+    image: tealeafThumb,
+    gallery: [tealeaf, tealeaf1, tealeaf2],
+    github: "https://github.com/LasithaAmarasinghe/Tea-Leaf-Lens",
+  },
+  {
+    title: "Transformer Management System",
+    description: "Scalable inspection platform utilizing a Java-Python microservice architecture to automate thermal anomaly detection via Computer Vision.",
+    tags: ["React.js", "Java Spring", "PostgreSQL"],
+    image: transform,
+    gallery: [transformer1, transformer2, transformer3, transformer4, transformer5, transformer6], 
+    github: "https://github.com/Web-Wizards-ENTC/Transformer",
   },
   {
     title: "Flower Exchange",
@@ -213,22 +202,6 @@ const projects = [
     gallery: [smartPlug1, smartPlug2, smartPlug3, smartPlug4, smartPlug5], 
     github: "https://github.com/LasithaAmarasinghe/Smarty-Plug",
   },
-  { 
-    title: "StudyMate",
-    description: "Web app that helps students track coursework, assignments, and deadlines in one place, reducing the stress of managing heavy academic workloads.",
-    tags: ["React.js", "Tailwind CSS", "Web Development"],
-    image: studymate,
-    gallery: [studymate1, studymate2, studymate3, studymate4, studymate5, studymate6], 
-    github: "https://github.com/LasithaAmarasinghe/StudyMate",
-  },
-  { 
-    title: "YouTube Comment Analysis",
-    description: "Analyzes up to 1000 YouTube comments with VaderSentiment and visualizes positive, negative, and neutral trends using bar and pie charts.",
-    tags: ["Sentiment Analysis", "Data Visualization"],
-    image: youtube,
-    gallery: [youtube1, youtube2], 
-    github: "https://github.com/LasithaAmarasinghe/YouTube-Comment-Analysis",
-  },
   {
     title: "Disaster Response Bot",
     description: "WhatsApp-integrated bot that monitors public groups real time during floods in Sri Lanka, turning messages into a structured dashboard.",
@@ -256,7 +229,7 @@ const Projects = () => {
   const visibleProjects = showAll ? projects : projects.slice(0, INITIAL_VISIBLE_COUNT);
 
   return (
-    <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-muted/30" id="projects">
+    <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-background" id="projects">
       <div className="container mx-auto max-w-7xl">
 				<SectionHeading title="Projects" />
 
@@ -357,6 +330,14 @@ const Projects = () => {
                       <Github className="h-4 w-4 mr-2" />
                       GitHub
                     </Button>
+                    {"paper" in project && project.paper && (
+                      <Button asChild variant="outline" size="sm">
+                        <a href={project.paper} target="_blank" rel="noopener noreferrer">
+                          <FileText className="h-4 w-4 mr-2" />
+                          Paper
+                        </a>
+                      </Button>
+                    )}
                   </div>
                 </div>
               </div>

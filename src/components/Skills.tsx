@@ -105,7 +105,7 @@ const skillGroups = [
 
 const Skills = () => {
   return (
-    <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-background" id="skills">
+    <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-muted/30" id="skills">
       <div className="container mx-auto max-w-7xl">
         <SectionHeading title="Skills" />
         <div className="mx-auto max-w-5xl grid md:grid-cols-2 lg:grid-cols-3 gap-6">

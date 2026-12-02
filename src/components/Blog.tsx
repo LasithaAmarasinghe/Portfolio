@@ -130,7 +130,7 @@ const Blog = () => {
   const visibleBlogPosts = showAll ? blogPosts : blogPosts.slice(0, INITIAL_VISIBLE_COUNT);
 
   return (
-    <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-muted/30" id="blog">
+    <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-background" id="blog">
       <div className="container mx-auto max-w-7xl">
         <SectionHeading title="Blog" />
 

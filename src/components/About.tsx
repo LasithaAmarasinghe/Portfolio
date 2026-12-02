@@ -1,46 +1,52 @@
 import { Badge } from "@/components/ui/badge";
 import SectionHeading from "@/components/SectionHeading";
-import { Brain, Code, Bot, GitBranch } from "lucide-react";
+import { Bot, Eye, Layers, ShieldCheck } from "lucide-react";
 
 const About = () => {
   return (
     <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-background" id="about">
       <div className="container mx-auto max-w-7xl">
-        <SectionHeading title="About Me" subtitle="Passionate about leveraging AI to solve real-world problems" />
+        <SectionHeading title="About Me" subtitle="Building AI that understands people" />
 
         <div className="flex flex-col gap-10 sm:gap-12 mb-6">
           <div className="max-w-4xl mx-auto space-y-5 text-base sm:text-lg animate-fade-in">
             <p className="text-foreground leading-relaxed">
-              I'm an AI/ML Software Engineer at Kaya Intelligence, where I build multi-agent systems. I researched
-              AR assistants at NUS, fusing voice, vision, and gaze into a low-latency multimodal pipeline.
+              I'm an AI/ML Engineer and researcher interested in human-AI interaction — how intelligent
+              systems can perceive context and collaborate with people naturally.
             </p>
             <p className="text-foreground leading-relaxed">
-              Much of my work sits in computer vision and deep learning - estimating neonatal vitals from
-              facial video and tracking drones across fused RGB and infrared imagery. I achieved a top 100
-              ranking in IEEEXtreme, competing against 8,500+ teams worldwide.
+              At <span className="font-semibold">National University of Singapore</span>, I built a
+              context-aware Augmented Reality agent that fuses vision, gaze, and speech.
+              At <span className="font-semibold">University of Moratuwa</span>, I developed a
+              privacy-preserving system that estimates neonatal vital signs from facial
+              video.
+            </p>
+            <p className="text-foreground leading-relaxed">
+              Currently, I build production multi-agent systems at <span className="font-semibold">Kaya</span>,
+              automating hiring and healthcare data workflows.
             </p>
           </div>
 
           <div className="mx-auto w-full max-w-5xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             <div className="bg-gradient-card p-5 sm:p-6 rounded-lg border border-border shadow-sm hover:border-primary/50 hover:shadow-glow-primary transition-all duration-300">
-              <Brain className="h-8 w-8 text-primary mb-4" />
-              <h3 className="font-semibold mb-2">Machine Learning</h3>
-              <p className="text-sm text-muted-foreground">Advanced ML Algorithms & Model Optimization</p>
+              <Eye className="h-8 w-8 text-primary mb-4" />
+              <h3 className="font-semibold mb-2">Human-AI Interaction</h3>
+              <p className="text-sm text-muted-foreground">Intent-aware interfaces for wearable computing</p>
             </div>
             <div className="bg-gradient-card p-5 sm:p-6 rounded-lg border border-border shadow-sm hover:border-primary/50 hover:shadow-glow-primary transition-all duration-300">
-              <Code className="h-8 w-8 text-secondary mb-4" />
-              <h3 className="font-semibold mb-2">Deep Learning</h3>
-              <p className="text-sm text-muted-foreground">Neural Networks, Transformers & Vision Models</p>
+              <Layers className="h-8 w-8 text-secondary mb-4" />
+              <h3 className="font-semibold mb-2">Multimodal AI</h3>
+              <p className="text-sm text-muted-foreground">Fusing vision, gaze, speech & RGB-thermal signals</p>
             </div>
             <div className="bg-gradient-card p-5 sm:p-6 rounded-lg border border-border shadow-sm hover:border-primary/50 hover:shadow-glow-primary transition-all duration-300">
               <Bot className="h-8 w-8 text-accent mb-4" />
-              <h3 className="font-semibold mb-2">AI Agents</h3>
-              <p className="text-sm text-muted-foreground">Multi-Agent Systems & Orchestration</p>
+              <h3 className="font-semibold mb-2">Intelligent Agents</h3>
+              <p className="text-sm text-muted-foreground">Context-aware & multi-agent LLM systems</p>
             </div>
             <div className="bg-gradient-card p-5 sm:p-6 rounded-lg border border-border shadow-sm hover:border-primary/50 hover:shadow-glow-primary transition-all duration-300">
-              <GitBranch className="h-8 w-8 text-primary mb-4" />
-              <h3 className="font-semibold mb-2">MLOps</h3>
-              <p className="text-sm text-muted-foreground">Model Deployment & Monitoring</p>
+              <ShieldCheck className="h-8 w-8 text-primary mb-4" />
+              <h3 className="font-semibold mb-2">Privacy-Preserving AI</h3>
+              <p className="text-sm text-muted-foreground">On-device inference & anonymized physiological sensing</p>
             </div>
           </div>
         </div>

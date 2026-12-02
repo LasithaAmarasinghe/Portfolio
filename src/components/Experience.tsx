@@ -60,7 +60,7 @@ const experiences = [
     logo: uom
   },
   {
-    title: "Research Intern",
+    title: "Research Scholar",
     company: "National University of Singapore",
     location: "Singapore",
     period: "Dec 2024 - May 2025",

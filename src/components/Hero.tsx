@@ -1,6 +1,5 @@
-import { Button } from "@/components/ui/button";
-import { Github, Linkedin, Mail } from "lucide-react";
-import { SiMedium } from "react-icons/si";
+import { FileText, Github, Linkedin } from "lucide-react";
+import { SiGooglescholar, SiMedium } from "react-icons/si";
 import heroBg from "@/assets/hero-bg.jpg";
 import React, { useEffect, useState } from "react";
 
@@ -13,11 +12,10 @@ import profilePic6 from "@/assets/about/lasitha6.jpg";
 import profilePic7 from "@/assets/about/lasitha7.jpg";
 
 const taglines = [
-	{ text: "AI/ML Enthusiast" },
 	{ text: "Innovator" },
+	{ text: "Researcher" },
 	{ text: "Problem Solver" },
-	{ text: "Tech Enthusiast" },
-	{ text: "Developer" }
+	{ text: "Engineer" }
 ];
 
 const AnimatedTagline = () => {
@@ -109,28 +107,10 @@ const Hero = () => {
 							</span>
 						</div>
 						<p className="text-lg md:text-xl text-muted-foreground mb-12 max-w-2xl mx-auto lg:mx-0 animate-fade-in-delay text-center lg:text-left">
-							Specializing in <span className="whitespace-nowrap">machine learning</span>, <span className="whitespace-nowrap">deep learning</span>, <br className="hidden sm:block" />
-							and AI-powered solutions. <br className="hidden sm:block" />
-							Engineering intelligent systems that solve<br className="hidden sm:block" /> real-world problems.
+							Exploring the intersection of HCI and AI, <br className="hidden sm:block" />
+							building systems that understand and adapt to people.
 						</p>
-						<div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center lg:justify-start animate-fade-in-delay">
-							<a href="#projects" className="w-full sm:w-auto">
-								<Button
-									variant="hero"
-									size="lg"
-									className="w-full sm:w-auto bg-primary text-primary-foreground hover:bg-secondary transition-colors duration-300"
-								>
-									View Projects
-								</Button>
-							</a>
-							<a href="#contact" className="w-full sm:w-auto">
-								<Button variant="outline" size="lg" className="w-full sm:w-auto">
-									<Mail className="mr-2" />
-									Get In Touch
-								</Button>
-							</a>
-						</div>
-						<div className="flex gap-6 justify-center lg:justify-start mt-8 sm:mt-12 animate-fade-in-delay">
+						<div className="flex gap-6 justify-center lg:justify-start animate-fade-in-delay">
 							<a
 								href="https://github.com/LasithaAmarasinghe"
 								target="_blank"
@@ -159,11 +139,23 @@ const Hero = () => {
 								<SiMedium className="h-6 w-6" />
 							</a>
 							<a
-								href="#contact"
+								href="https://scholar.google.com/citations?user=yg74WT4AAAAJ&hl=en"
+								target="_blank"
+								rel="noopener noreferrer"
 								className="text-muted-foreground hover:text-primary transition-colors transform hover:scale-125 hover:drop-shadow-glow duration-300"
-								aria-label="Email"
+								aria-label="Google Scholar"
 							>
-								<Mail className="h-6 w-6" />
+								<SiGooglescholar className="h-6 w-6" />
+							</a>
+							<a
+								href="/CV_Lasitha_Amarasinghe.pdf"
+								target="_blank"
+								rel="noopener noreferrer"
+								className="text-muted-foreground hover:text-primary transition-colors transform hover:scale-125 hover:drop-shadow-glow duration-300"
+								aria-label="CV"
+								title="CV"
+							>
+								<FileText className="h-6 w-6" />
 							</a>
 						</div>
 					</div>

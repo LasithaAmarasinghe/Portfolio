@@ -1,12 +1,27 @@
 import { Button } from "@/components/ui/button";
 import SectionHeading from "@/components/SectionHeading";
 import { Card, CardContent } from "@/components/ui/card";
-import { Github, Linkedin, Mail, MessageSquare } from "lucide-react";
+import { useState } from "react";
+import { Check, Copy, Github, Linkedin, Mail, MessageSquare } from "lucide-react";
 import { SiMedium } from "react-icons/si";
 
+const EMAIL = "amarasinghelra@gmail.com";
+
 const Contact = () => {
+  const [copied, setCopied] = useState(false);
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard unavailable (e.g. insecure context) — leave the mailto link as the fallback.
+    }
+  };
+
   return (
-    <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-background" id="contact">
+    <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-muted/30" id="contact">
       <div className="container mx-auto max-w-4xl">
 				<SectionHeading title="Let's Connect" subtitle="Interested in collaboration or have a project in mind? Let's talk!" />
 				<Card className="bg-gradient-card border-border shadow-glow-primary animate-fade-in-delay">
@@ -18,12 +33,23 @@ const Contact = () => {
                     <Mail className="h-5 w-5 mr-2 text-primary" />
                     Email
                   </h3>
-                  <a 
-                    href="mailto:amarasinghelra@gmail.com" 
-                    className="text-muted-foreground hover:text-primary transition-colors"
-                  >
-                    amarasinghelra@gmail.com
-                  </a>
+                  <div className="flex items-center gap-2">
+                    <a
+                      href={`mailto:${EMAIL}`}
+                      className="text-muted-foreground hover:text-primary transition-colors"
+                    >
+                      {EMAIL}
+                    </a>
+                    <button
+                      type="button"
+                      onClick={copyEmail}
+                      aria-label={copied ? "Email copied" : "Copy email"}
+                      title={copied ? "Copied!" : "Copy email"}
+                      className="p-1.5 rounded-md text-muted-foreground hover:text-primary hover:bg-muted transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                    >
+                      {copied ? <Check className="h-4 w-4 text-primary" /> : <Copy className="h-4 w-4" />}
+                    </button>
+                  </div>
                 </div>
 
                 <div>
@@ -77,7 +103,7 @@ const Contact = () => {
                   </Button>
                 </a>
                 <a
-                  href="/Lasitha%20Amarasinghe%20CV.pdf"
+                  href="/CV_Lasitha_Amarasinghe.pdf"
                   download
                   className="w-full"
                   target="_blank"
